@@ -1,0 +1,22 @@
+.header .navbar {
+    padding: 1.5rem 1rem !important;
+}
+
+.active {
+  color: #f59e0b !important;
+}
+
+.langBtn {
+  color: #6b7280; /* muted */
+}
+
+.langActive {
+  color: #f59e0b !important;
+}
+
+.header {
+  .nav-link:hover,
+  .nav-link:focus {
+    color: #f59e0b !important;
+  }
+}
